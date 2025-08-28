@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CastleGate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><span style="font-size:2rem;">🏰</span> CastleGate</h1>
+            <select id="languageSelect">
+                <option value="de">Deutsch</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+        <div class="tabs">
+            <button id="encryptTab" class="active"><i class="fa-solid fa-lock"></i> <span class="tab-encrypt">Verschlüsseln</span></button>
+            <button id="decryptTab"><i class="fa-solid fa-unlock"></i> <span class="tab-decrypt">Entschlüsseln</span></button>
+        </div>
+        <div id="encryptSection" class="tab-content">
+            <h2 class="encrypt-title">Datei verschlüsseln</h2>
+            <div id="dropZone" class="drop-zone"><i class="fa-solid fa-file-arrow-up"></i> <span class="drop-encrypt">Datei hierher ziehen oder klicken</span></div>
+            <input type="file" id="fileInput" style="display:none">
+            <input type="password" id="keyInput" placeholder="Schlüssel eingeben">
+            <div class="action-row">
+                <button id="encryptBtn"><i class="fa-solid fa-lock"></i> <span class="btn-encrypt">Verschlüsseln & Herunterladen</span></button>
+                <button id="resetEncryptBtn" type="button" class="reset-btn" title="Reset"><i class="fa-solid fa-rotate-left"></i></button>
+            </div>
+        </div>
+        <div id="decryptSection" class="tab-content" style="display:none">
+            <h2 class="decrypt-title">Datei entschlüsseln</h2>
+            <div id="dropZoneDecrypt" class="drop-zone"><i class="fa-solid fa-file-arrow-down"></i> <span class="drop-decrypt">.castlegate Datei hierher ziehen oder klicken</span></div>
+            <input type="file" id="fileInputDecrypt" style="display:none">
+            <input type="password" id="keyInputDecrypt" placeholder="Schlüssel eingeben">
+            <div class="action-row">
+                <button id="decryptBtn"><i class="fa-solid fa-unlock"></i> <span class="btn-decrypt">Entschlüsseln & Herunterladen</span></button>
+                <button id="resetDecryptBtn" type="button" class="reset-btn" title="Reset"><i class="fa-solid fa-rotate-left"></i></button>
+            </div>
+        </div>
+        <div class="footer">
+            <span style="font-size:1.2rem;">❤️</span> We love open source –
+            <a href="https://github.com/Phil-icyou/CastleGate" target="_blank" rel="noopener" class="github-link">GitHub</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
